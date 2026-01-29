@@ -1,0 +1,37 @@
+
+> incident-reporter@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 1109ms
+○ Compiling /test-db ...
+ GET /test-db 200 in 5.3s (compile: 5.0s, render: 313ms)
+ GET /test-db 200 in 200ms (compile: 74ms, render: 126ms)
+ GET /test-db 200 in 643ms (compile: 399ms, render: 244ms)
+ GET /test-db 200 in 414ms (compile: 44ms, render: 371ms)
+ GET /test-db 200 in 361ms (compile: 157ms, render: 204ms)
+ GET /test-db 200 in 759ms (compile: 350ms, render: 409ms)
+ GET /test-db 200 in 65ms (compile: 6ms, render: 59ms)
+ GET /test-db 200 in 464ms (compile: 193ms, render: 271ms)
+ GET /test-db 200 in 107ms (compile: 11ms, render: 96ms)
+ GET /test-db 200 in 656ms (compile: 168ms, render: 487ms)
+ GET /test-db 200 in 524ms (compile: 313ms, render: 212ms)
+ GET /test-db 200 in 2.6s (compile: 1164ms, render: 1419ms)
+○ Compiling / ...
+ GET / 200 in 12.9s (compile: 12.7s, render: 224ms)
+○ Compiling /test-form ...
+ GET /test-form 200 in 7.9s (compile: 7.5s, render: 422ms)
+✓ Compiled in 241ms
+ GET /test-pyodide 200 in 1454ms (compile: 1204ms, render: 250ms)
+ GET / 200 in 642ms (compile: 297ms, render: 345ms)
+✓ Compiled in 326ms
+ GET / 200 in 1394ms (compile: 413ms, render: 981ms)
